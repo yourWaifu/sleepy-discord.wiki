@@ -1,7 +1,7 @@
 - [ ] [Home](https://github.com/NoNamer64/sleepy-discord/wiki)
 - [ ] [DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)
   - Functions
-    * [sendMessage]()
+    * [sendMessage](https://github.com/NoNamer64/sleepy-discord/wiki/sendMessage)
     * [uploadFile]()
     * [editMessage]()
     * [deleteMessage]()
