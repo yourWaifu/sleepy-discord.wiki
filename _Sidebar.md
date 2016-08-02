@@ -1,12 +1,15 @@
 - [ ] [Home](https://github.com/NoNamer64/sleepy-discord/wiki)
 - [ ] [DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)
   - Functions
+    * post
     * [sendMessage](https://github.com/NoNamer64/sleepy-discord/wiki/sendMessage)
-    * [uploadFile]()
-    * [editMessage]()
-    * [deleteMessage]()
+    * uploadFile
+    * editMessage
+    * deleteMessage
+    * waitTilReady
+    * isReady
   - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
-    * [onReady]()
-    * [onMessage]()
-    * [onEditedMessage]()
-    * [onHeartbeat]()
+    * onReady
+    * onMessage
+    * onEditedMessage
+    * onHeartbeat
