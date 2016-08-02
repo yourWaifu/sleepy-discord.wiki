@@ -34,3 +34,4 @@ Output: Message sent
 ```
 Hello
 ```
+![](https://upload.wikimedia.org/wikipedia/commons/5/5b/Hello_smile.png)
