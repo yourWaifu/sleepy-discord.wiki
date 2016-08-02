@@ -1,6 +1,7 @@
 <sup>DiscordClient</sup>
 
-#<sup>SleepyDiscord::**DiscordClient**</sup>
+SleepyDiscord::*DiscordClient*
+=====
 Defined in the `client.h`
 
     class DiscordClient
