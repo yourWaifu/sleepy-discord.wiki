@@ -3,7 +3,7 @@
   - Functions
     * post
     * [sendMessage](https://github.com/NoNamer64/sleepy-discord/wiki/sendMessage)
-    * uploadFile
+    * [uploadFile](https://github.com/NoNamer64/sleepy-discord/wiki/uploadFile)
     * editMessage
     * deleteMessage
     * waitTilReady
