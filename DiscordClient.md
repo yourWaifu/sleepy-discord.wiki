@@ -17,7 +17,7 @@ The DiscordClient class is the base class for a client that can be used to send 
 ##[Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
 * [onReady]() Called when the Client is ready
 * [onMessage]() Called when the Client receives a new message
-* [onEditedMessage]() Called when the Client receives a edited message
+* [onEditedMessage]() Called when the Client receives an edited message
 * [onHeartbeat]() Called after the Client sends a heartbeat
 
 ##Example
