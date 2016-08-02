@@ -5,7 +5,7 @@
     * [sendMessage](https://github.com/NoNamer64/sleepy-discord/wiki/sendMessage)
     * [uploadFile](https://github.com/NoNamer64/sleepy-discord/wiki/uploadFile)
     * [editMessage](https://github.com/NoNamer64/sleepy-discord/wiki/editMessage)
-    * deleteMessage
+    * [deleteMessage](https://github.com/NoNamer64/sleepy-discord/wiki/deleteMessage)
     * waitTilReady
     * isReady
   - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
