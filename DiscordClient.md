@@ -18,6 +18,8 @@ The DiscordClient class is the base class for a client that can be used to send 
 
 ##Example
 ```cpp
+#include <sleepy_discord>
+
 class myClientClass : public SleepyDiscord::DiscordClient {
 public:
     //this calls the DiscordClient constructor
@@ -28,4 +30,18 @@ public:
 	        message.reply("Hello " + message.author.username);
     }
 };
+
+int main() {
+    myClientClass client("token");
+    while(true)
+         std::this_thread::sleep_for(std::chrono::seconds(1));
+}
+```
+Input: Message received
+```
+whcg hello
+```
+Possible Output: Message sent
+```
+Hello Sleepy Flower Girl
 ```
