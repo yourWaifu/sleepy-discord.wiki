@@ -1,0 +1,36 @@
+<sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > uploadFile</sup>
+
+SleepyDiscord::*uploadFile*
+=====
+Defined in the `client.h`
+```cpp
+int uploadFile(std::string channel_id, std::string fileLocation, std::string message);
+```
+
+##Parameters
+* **channel_id** The id of the channel you want to post the message to
+* **fileLocation** The Location to the file
+* **message** The message you want to post
+
+##Return value
+A HTTP [response/error code](https://discordapp.com/developers/docs/topics/response-codes#http-responseerror-codes)
+
+##Example
+```
+#include <sleepy_discord.h>
+
+class myClientClass : public SleepyDiscord::DiscordClient {
+public:
+	myClientClass(const std::string token) : DiscordClient(token) {}
+};
+
+int main() {
+	myClientClass client("token");
+	client.waitTilReady();
+	client.uploadFile("channel id", "C:/Users/name/Documents/hello.png" "Hello");
+}
+```
+Output: Message sent
+```
+Hello
+```
