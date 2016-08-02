@@ -1,0 +1,12 @@
+- [ ] [Home](https://github.com/NoNamer64/sleepy-discord/wiki)
+- [ ] [DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)
+  - Functions
+    * [sendMessage]()
+    * [uploadFile]()
+    * [editMessage]()
+    * [deleteMessage]()
+  - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
+    * [onReady]()
+    * [onMessage]()
+    * [onEditedMessage]()
+    * [onHeartbeat]()
