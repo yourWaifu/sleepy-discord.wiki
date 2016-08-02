@@ -1,0 +1,35 @@
+<sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > sendMessage</sup>
+
+SleepyDiscord::*sendMessage*
+=====
+Defined in the `client.h`
+```cpp
+int sendMessage(std::string channel_id, std::string message);
+```
+
+##Parameters
+* **channel_id** The id of the channel you want to post the message to
+* **message** The message you want to post
+
+##Return value
+A HTTP [response/error code](https://discordapp.com/developers/docs/topics/response-codes#http-responseerror-codes)
+
+##Example
+```
+#include <sleepy_discord.h>
+
+class myClientClass : public SleepyDiscord::DiscordClient {
+public:
+	myClientClass(const std::string token) : DiscordClient(token) {}
+};
+
+int main() {
+	myClientClass client("token");
+	client.waitTilReady();
+	client.sendMessage("channel id", "Hello");
+}
+```
+Output: Message sent
+```
+Hello
+```
