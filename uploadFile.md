@@ -6,6 +6,7 @@ Defined in the `client.h`
 ```cpp
 int uploadFile(std::string channel_id, std::string fileLocation, std::string message);
 ```
+Post a file with a message to a channel
 
 ##Parameters
 * **channel_id** The id of the channel you want to post the message to
