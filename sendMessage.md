@@ -6,6 +6,7 @@ Defined in the `client.h`
 ```cpp
 int sendMessage(std::string channel_id, std::string message);
 ```
+Post a message to a channel.
 
 ##Parameters
 * **channel_id** The id of the channel you want to post the message to
