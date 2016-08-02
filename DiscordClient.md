@@ -1,3 +1,5 @@
+<sup>DiscordClient</sup>
+
 Defined in the `client.h`
 
     class DiscordClient
