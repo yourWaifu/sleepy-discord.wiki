@@ -1,6 +1,6 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > uploadFile</sup>
 
-SleepyDiscord::*uploadFile*
+SleepyDiscord::DiscordClient::*uploadFile*
 =====
 Defined in the `client.h`
 ```cpp
