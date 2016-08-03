@@ -10,6 +10,6 @@
     * isReady
   - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
     * [onReady](https://github.com/NoNamer64/sleepy-discord/wiki/onReady)
-    * onMessage
+    * [onMessage](https://github.com/NoNamer64/sleepy-discord/wiki/onMessage)
     * onEditedMessage
     * onHeartbeat
