@@ -9,7 +9,7 @@
     * waitTilReady
     * isReady
   - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
-    * onReady
+    * [onReady](https://github.com/NoNamer64/sleepy-discord/wiki/onReady)
     * onMessage
     * onEditedMessage
     * onHeartbeat
