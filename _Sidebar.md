@@ -12,4 +12,4 @@
     * [onReady](https://github.com/NoNamer64/sleepy-discord/wiki/onReady)
     * [onMessage](https://github.com/NoNamer64/sleepy-discord/wiki/onMessage)
     * [onEditedMessage](https://github.com/NoNamer64/sleepy-discord/wiki/onEditedMessage)
-    * onHeartbeat
+    * [onHeartbeat](https://github.com/NoNamer64/sleepy-discord/wiki/onHeartbeat)
