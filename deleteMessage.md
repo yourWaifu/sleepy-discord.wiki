@@ -1,6 +1,6 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > deleteMessage</sup>
 
-SleepyDiscord::*deleteMessage*
+SleepyDiscord::DiscordClient::*deleteMessage*
 =====
 Defined in the `client.h`
 ```cpp
