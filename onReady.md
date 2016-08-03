@@ -9,4 +9,4 @@ virtual void onReady(JSON* jsonMessage);
 Called when the Client is ready, but before `isReady()` is true
 
 ##Parameters
-* **jsonMessage** Parsed JSON with all the info from the ready payload
+* **jsonMessage** Parsed JSON with all the info from the READY payload
