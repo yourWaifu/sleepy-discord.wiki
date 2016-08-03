@@ -17,7 +17,7 @@ A HTTP [response/error code](https://discordapp.com/developers/docs/topics/respo
 
 ##Example
 ```
-#include <sleepy_discord.h>
+#include <sleepy_discord>
 
 class myClientClass : public SleepyDiscord::DiscordClient {
 public:
