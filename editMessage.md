@@ -1,6 +1,6 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > editMessage</sup>
 
-SleepyDiscord::*editMessage*
+SleepyDiscord::DiscordClient::*editMessage*
 =====
 Defined in the `client.h`
 ```cpp
