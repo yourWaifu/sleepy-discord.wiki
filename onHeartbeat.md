@@ -6,7 +6,7 @@ Defined in the `client.h`
 ```cpp
 virtual void onHeartbeat();
 ```
-Called after the Client sends a heartbeat
+Called after the Client sends a [heartbeat](https://discordapp.com/developers/docs/topics/gateway#gateway-heartbeat)
 
 ##Parameters
 * None
