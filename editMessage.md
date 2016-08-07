@@ -1,4 +1,5 @@
-<sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > editMessage</sup>
+<sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > editMessage<br />
+Version as of Writing: `Prerelease`</sup>
 
 SleepyDiscord::DiscordClient::*editMessage*
 =====
