@@ -1,5 +1,6 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > onEditedMessage<br />
-Version as of Writing: `Prerelease`</sup><br />
+Version as of Writing: `Prerelease`</sup>
+
 SleepyDiscord::DiscordClient::*onEditedMessage*
 =====
 Defined in the `client.h`
