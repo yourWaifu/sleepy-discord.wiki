@@ -1,4 +1,5 @@
-<sup>DiscordClient</sup>
+<sup>DiscordClient<br />
+Version as of Writing: `Prerelease`</sup>
 
 SleepyDiscord::*DiscordClient*
 =====
