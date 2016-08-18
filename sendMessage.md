@@ -1,9 +1,9 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > sendMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::*sendMessage*
+SleepyDiscord::DiscordClient::[*sendMessage*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L63)
 =====
-Defined in the `client.h`
+[Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L43)
 ```cpp
 int sendMessage(std::string channel_id, std::string message);
 ```
