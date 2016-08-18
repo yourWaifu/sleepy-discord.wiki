@@ -1,9 +1,9 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > uploadFile<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::*uploadFile*
+SleepyDiscord::DiscordClient::[*uploadFile*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L69)
 =====
-Defined in the `client.h`
+[Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L44)
 ```cpp
 int uploadFile(std::string channel_id, std::string fileLocation, std::string message);
 ```
