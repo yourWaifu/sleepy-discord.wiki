@@ -9,7 +9,7 @@ virtual void onReady(JSON* jsonMessage);
 ```
 Called when the Client is ready, but before `isReady()` is true
 
-##Triggers
+##When it occurs
 [sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L167)
 
 ##Parameters
