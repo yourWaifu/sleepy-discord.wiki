@@ -1,7 +1,7 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > onMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::*onMessage*
+SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::*onMessage*
 =====
 Defined in the `client.h`
 ```cpp
@@ -12,7 +12,7 @@ Called when the Client receives a new message
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [MESSAGE_CREATE event](https://discordapp.com/developers/docs/topics/gateway#channel-create)
 
-##When it occurs
+##Function calls
 [sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L170)
 
 ##[Example](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient#example)
