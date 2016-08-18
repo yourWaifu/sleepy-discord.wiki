@@ -3,7 +3,7 @@ Version as of Writing: `Prerelease`</sup>
 
 SleepyDiscord::*DiscordClient*
 =====
-Defined in the `client.h`
+[Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L28)
 ```cpp
 class DiscordClient {
 ```
