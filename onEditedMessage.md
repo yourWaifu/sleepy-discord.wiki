@@ -3,7 +3,7 @@ Version as of Writing: `Prerelease`</sup>
 
 SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::*onEditedMessage*
 =====
-Defined in the `client.h`
+[Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L53)
 ```cpp
 virtual void onEditedMessage(JSON* jsonMessage);
 ```
