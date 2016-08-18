@@ -1,7 +1,7 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > onEditedMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::*onEditedMessage*
+SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::*onEditedMessage*
 =====
 Defined in the `client.h`
 ```cpp
@@ -12,7 +12,7 @@ Called when the Client receives an edited message
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [MESSAGE_UPDATE event](https://discordapp.com/developers/docs/topics/gateway#channel-update)
 
-##When it occurs
+##Function calls
 [sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L172)
 
 ##Example
