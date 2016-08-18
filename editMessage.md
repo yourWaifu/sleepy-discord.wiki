@@ -1,7 +1,7 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > editMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::[*editMessage*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L78)
+SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::[*editMessage*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L78)
 =====
 [Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L45)
 ```cpp
