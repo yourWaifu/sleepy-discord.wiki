@@ -12,6 +12,9 @@ Called when the Client receives an edited message
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [MESSAGE_UPDATE event](https://discordapp.com/developers/docs/topics/gateway#channel-update)
 
+##When it occurs
+[sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L172)
+
 ##Example
 ```
 #include <sleepy_discord>
