@@ -3,11 +3,14 @@ Version as of Writing: `Prerelease`</sup>
 
 SleepyDiscord::DiscordClient::*onReady*
 =====
-Defined in the `client.h`
+[Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L51)
 ```cpp
 virtual void onReady(JSON* jsonMessage);
 ```
 Called when the Client is ready, but before `isReady()` is true
+
+##Triggers
+[sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L167)
 
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [READY event](https://discordapp.com/developers/docs/topics/gateway#ready)
