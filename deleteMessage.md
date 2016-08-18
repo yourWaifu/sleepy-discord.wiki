@@ -1,7 +1,7 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > deleteMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::[*deleteMessage*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L84)
+SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::[*deleteMessage*](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L84)
 =====
 [Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L46)
 ```cpp
