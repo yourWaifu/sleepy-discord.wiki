@@ -11,3 +11,6 @@ Called after the Client sends a [heartbeat](https://discordapp.com/developers/do
 
 ##Parameters
 * None
+
+##When it occurs
+[sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L194)
