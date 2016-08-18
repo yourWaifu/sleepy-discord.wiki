@@ -12,4 +12,7 @@ Called when the Client receives a new message
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [MESSAGE_CREATE event](https://discordapp.com/developers/docs/topics/gateway#channel-create)
 
+##When it occurs
+[sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L170)
+
 ##[Example](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient#example)
