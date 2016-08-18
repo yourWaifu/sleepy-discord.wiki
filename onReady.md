@@ -1,7 +1,7 @@
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > onReady<br />
 Version as of Writing: `Prerelease`</sup>
 
-SleepyDiscord::DiscordClient::*onReady*
+SleepyDiscord::[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient)::*onReady*
 =====
 [Defined in the `client.h`](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.h#L51)
 ```cpp
@@ -12,5 +12,5 @@ Called when the Client is ready, but before `isReady()` is true
 ##Parameters
 * **jsonMessage** Parsed JSON with all the info from the [READY event](https://discordapp.com/developers/docs/topics/gateway#ready)
 
-##When it occurs
+##Function calls
 [sleepy_discord/client.cpp](https://github.com/NoNamer64/sleepy-discord/blob/master/sleepy_discord/client.cpp#L167)
