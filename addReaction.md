@@ -20,7 +20,7 @@ Adds reaction to a message. Uses [Create Reaction](https://discordapp.com/develo
 true on success, otherwise false
 
 ##Example
-```
+```cpp
 #include <sleepy_discord>
 
 class myClientClass : public SleepyDiscord::DiscordClient {
