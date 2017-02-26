@@ -6,6 +6,7 @@
     * [uploadFile](https://github.com/NoNamer64/sleepy-discord/wiki/uploadFile)
     * [editMessage](https://github.com/NoNamer64/sleepy-discord/wiki/editMessage)
     * [deleteMessage](https://github.com/NoNamer64/sleepy-discord/wiki/deleteMessage)
+    * [addReaction](https://github.com/NoNamer64/sleepy-discord/wiki/addReaction)
     * waitTilReady
     * isReady
   - [Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
