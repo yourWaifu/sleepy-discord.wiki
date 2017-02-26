@@ -14,6 +14,7 @@ The DiscordClient class is the base class for a client that can be used to send 
 * [uploadFile](https://github.com/NoNamer64/sleepy-discord/wiki/uploadFile) Post a file to a channel with a message
 * [editMessage](https://github.com/NoNamer64/sleepy-discord/wiki/editMessage) Edit a previously sent message
 * [deleteMessage](https://github.com/NoNamer64/sleepy-discord/wiki/deleteMessage) Delete a message.
+* [addReaction](https://github.com/NoNamer64/sleepy-discord/wiki/addReaction)
 
 ##[Events](https://github.com/NoNamer64/sleepy-discord/wiki/Events)
 * [onReady](https://github.com/NoNamer64/sleepy-discord/wiki/onReady) Called when the Client is ready
