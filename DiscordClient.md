@@ -1,3 +1,5 @@
+This an older version of the documentation. Here's a more up to date version: https://yourwaifu.github.io/sleepy-discord/documentation.html#discordclient
+
 <sup>DiscordClient<br />
 Version as of Writing: `Prerelease`</sup>
 
