@@ -1,5 +1,3 @@
-This an older version of the documentation. Here's a more up to date version: https://yourwaifu.github.io/sleepy-discord/documentation.html#onmessage
-
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > onEditedMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
