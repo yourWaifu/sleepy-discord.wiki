@@ -1,3 +1,5 @@
+This an older version of the documentation. Here's a more up to date version: https://yourwaifu.github.io/sleepy-discord/documentation.html#editmessage
+
 <sup>[DiscordClient](https://github.com/NoNamer64/sleepy-discord/wiki/DiscordClient) > editMessage<br />
 Version as of Writing: `Prerelease`</sup>
 
